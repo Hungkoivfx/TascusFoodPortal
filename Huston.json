@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:51:21.095Z",
+  "updated_at": "2026-12-09T15:03:49.491Z",
   "records": [
     {
       "id": "Z032",
@@ -1038,6 +1038,16 @@
       "thoi_gian": "2026/12/09 20:51",
       "nguoi_bao_cao": "ĐỊNH",
       "noi_dung": "Cửa hành hết sốt bò băm",
+      "muc_do": "Thông thường",
+      "can_xu_ly": "Cần hỗ trợ",
+      "trang_thai_xu_ly": "Chưa xử lý"
+    },
+    {
+      "id": "Z113",
+      "chi_nhanh": "Khương Trung",
+      "thoi_gian": "2026/12/09 22:03",
+      "nguoi_bao_cao": "Định",
+      "noi_dung": "Sắp hết xx",
       "muc_do": "Thông thường",
       "can_xu_ly": "Cần hỗ trợ",
       "trang_thai_xu_ly": "Chưa xử lý"
