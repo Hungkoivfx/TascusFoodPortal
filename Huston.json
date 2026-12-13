@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:03:49.491Z",
+  "updated_at": "2026-12-13T15:15:50.543Z",
   "records": [
     {
       "id": "Z032",
@@ -1048,6 +1048,16 @@
       "thoi_gian": "2026/12/09 22:03",
       "nguoi_bao_cao": "Định",
       "noi_dung": "Sắp hết xx",
+      "muc_do": "Thông thường",
+      "can_xu_ly": "Cần hỗ trợ",
+      "trang_thai_xu_ly": "Chưa xử lý"
+    },
+    {
+      "id": "Z114",
+      "chi_nhanh": "Khương Trung",
+      "thoi_gian": "2026/12/13 22:15",
+      "nguoi_bao_cao": "Định",
+      "noi_dung": "Còn 2 gói sốt bò bằm",
       "muc_do": "Thông thường",
       "can_xu_ly": "Cần hỗ trợ",
       "trang_thai_xu_ly": "Chưa xử lý"
